@@ -21,6 +21,9 @@ domain: development
   §3 에 작은 표시 글자 10px 미만·돋움 금지, 한글 2024 실측, Avalonia 12(힌팅 Full). 0.1.2 → 0.1.3.
 - **검증**: `npm run build && npm run verify` 통과(dist 17 테마 × 13 형식 재생성 — Avalonia ShTokens 에 `ShColorIcon*` 52개). 쇼케이스(도커 8083)를
   Playwright 로 1440·390 확인 — 토큰 146개, 아이콘 색 견본 표시, 페이지 가로 넘침 없음, 콘솔 오류 0.
+- **배포**: `npm run deploy:site` — Vercel 로그인이 풀려 있어 사용자가 `vercel login`(브라우저 인증) 후 직접 실행(에이전트 실행은 권한 검사가 막음).
+  https://sh-design-system.vercel.app 200, `dist/classic/css/tokens.css` 에 `--sh-color-icon-*` 26줄, DESIGN.md §7 "두 색 평면 아이콘" 반영 확인.
+  Vercel 이 계정 2FA 설정을 권함(사용자에게 안내).
 - **다음**: 아이콘 세트 자체를 이 저장소 공용 자산으로(todo P2). sh-econsent 의 `design-tokens/` 는 `sh-ds init` 으로 다시 받아야 `ShColorIcon*` 가 생긴다
   (지금 두 앱은 아이콘 파일 안에 같은 값의 `Icon*` 브러시를 둔다).
 
