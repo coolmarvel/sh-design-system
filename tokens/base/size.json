@@ -21,6 +21,10 @@
     "icon": {
       "$value": "16px"
     },
+    "icon-large": {
+      "$value": "32px",
+      "$description": "리본 큰 버튼 아이콘(16px 아이콘의 32 격자 그림, 2배 정수 배율)"
+    },
     "titlebar": {
       "$value": "28px",
       "$description": "프레임리스 앱 타이틀바"

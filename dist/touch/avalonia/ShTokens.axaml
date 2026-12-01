@@ -143,6 +143,84 @@
   <!-- [+]/[-] 상자 테두리 -->
   <Color x:Key="ShColorTreeBox">#FF7B8490</Color>
   <SolidColorBrush x:Key="ShColorTreeBoxBrush" Color="{StaticResource ShColorTreeBox}"/>
+  <!-- 입력 컨트롤·문서 동작 -->
+  <Color x:Key="ShColorIconBlue">#FF2F7ED8</Color>
+  <SolidColorBrush x:Key="ShColorIconBlueBrush" Color="{StaticResource ShColorIconBlue}"/>
+  <!-- blue 윤곽 -->
+  <Color x:Key="ShColorIconBlueDark">#FF1A5499</Color>
+  <SolidColorBrush x:Key="ShColorIconBlueDarkBrush" Color="{StaticResource ShColorIconBlueDark}"/>
+  <!-- blue 면 -->
+  <Color x:Key="ShColorIconBlueLight">#FFCFE3F9</Color>
+  <SolidColorBrush x:Key="ShColorIconBlueLightBrush" Color="{StaticResource ShColorIconBlueLight}"/>
+  <!-- 추가·확인 -->
+  <Color x:Key="ShColorIconGreen">#FF3AA14B</Color>
+  <SolidColorBrush x:Key="ShColorIconGreenBrush" Color="{StaticResource ShColorIconGreen}"/>
+  <!-- green 윤곽 -->
+  <Color x:Key="ShColorIconGreenDark">#FF237A33</Color>
+  <SolidColorBrush x:Key="ShColorIconGreenDarkBrush" Color="{StaticResource ShColorIconGreenDark}"/>
+  <!-- green 면 -->
+  <Color x:Key="ShColorIconGreenLight">#FFD3EECF</Color>
+  <SolidColorBrush x:Key="ShColorIconGreenLightBrush" Color="{StaticResource ShColorIconGreenLight}"/>
+  <!-- 계산·나누기 -->
+  <Color x:Key="ShColorIconOrange">#FFF28C1E</Color>
+  <SolidColorBrush x:Key="ShColorIconOrangeBrush" Color="{StaticResource ShColorIconOrange}"/>
+  <!-- orange 윤곽 -->
+  <Color x:Key="ShColorIconOrangeDark">#FFB0600D</Color>
+  <SolidColorBrush x:Key="ShColorIconOrangeDarkBrush" Color="{StaticResource ShColorIconOrangeDark}"/>
+  <!-- orange 면 -->
+  <Color x:Key="ShColorIconOrangeLight">#FFFDE3C3</Color>
+  <SolidColorBrush x:Key="ShColorIconOrangeLightBrush" Color="{StaticResource ShColorIconOrangeLight}"/>
+  <!-- 삭제·경고 -->
+  <Color x:Key="ShColorIconRed">#FFE0413A</Color>
+  <SolidColorBrush x:Key="ShColorIconRedBrush" Color="{StaticResource ShColorIconRed}"/>
+  <!-- red 윤곽 -->
+  <Color x:Key="ShColorIconRedDark">#FFA8261F</Color>
+  <SolidColorBrush x:Key="ShColorIconRedDarkBrush" Color="{StaticResource ShColorIconRedDark}"/>
+  <!-- red 면 -->
+  <Color x:Key="ShColorIconRedLight">#FFFAD5D2</Color>
+  <SolidColorBrush x:Key="ShColorIconRedLightBrush" Color="{StaticResource ShColorIconRedLight}"/>
+  <!-- 섹션·구조 -->
+  <Color x:Key="ShColorIconPurple">#FF8C58C7</Color>
+  <SolidColorBrush x:Key="ShColorIconPurpleBrush" Color="{StaticResource ShColorIconPurple}"/>
+  <!-- purple 윤곽 -->
+  <Color x:Key="ShColorIconPurpleDark">#FF62389C</Color>
+  <SolidColorBrush x:Key="ShColorIconPurpleDarkBrush" Color="{StaticResource ShColorIconPurpleDark}"/>
+  <!-- purple 면 -->
+  <Color x:Key="ShColorIconPurpleLight">#FFE8DCF7</Color>
+  <SolidColorBrush x:Key="ShColorIconPurpleLightBrush" Color="{StaticResource ShColorIconPurpleLight}"/>
+  <!-- 데이터 -->
+  <Color x:Key="ShColorIconTeal">#FF16A2A0</Color>
+  <SolidColorBrush x:Key="ShColorIconTealBrush" Color="{StaticResource ShColorIconTeal}"/>
+  <!-- teal 윤곽 -->
+  <Color x:Key="ShColorIconTealDark">#FF0D7473</Color>
+  <SolidColorBrush x:Key="ShColorIconTealDarkBrush" Color="{StaticResource ShColorIconTealDark}"/>
+  <!-- teal 면 -->
+  <Color x:Key="ShColorIconTealLight">#FFCAEDEC</Color>
+  <SolidColorBrush x:Key="ShColorIconTealLightBrush" Color="{StaticResource ShColorIconTealLight}"/>
+  <!-- 강조·폴더 -->
+  <Color x:Key="ShColorIconYellow">#FFF7C531</Color>
+  <SolidColorBrush x:Key="ShColorIconYellowBrush" Color="{StaticResource ShColorIconYellow}"/>
+  <!-- yellow 윤곽 -->
+  <Color x:Key="ShColorIconYellowDark">#FFA27904</Color>
+  <SolidColorBrush x:Key="ShColorIconYellowDarkBrush" Color="{StaticResource ShColorIconYellowDark}"/>
+  <!-- yellow 면 -->
+  <Color x:Key="ShColorIconYellowLight">#FFFFF1C2</Color>
+  <SolidColorBrush x:Key="ShColorIconYellowLightBrush" Color="{StaticResource ShColorIconYellowLight}"/>
+  <!-- 종이·중립 윤곽 -->
+  <Color x:Key="ShColorIconLine">#FF56616F</Color>
+  <SolidColorBrush x:Key="ShColorIconLineBrush" Color="{StaticResource ShColorIconLine}"/>
+  <!-- 종이 안 글줄·보조선 -->
+  <Color x:Key="ShColorIconLineLight">#FFA7B0BC</Color>
+  <SolidColorBrush x:Key="ShColorIconLineLightBrush" Color="{StaticResource ShColorIconLineLight}"/>
+  <!-- 글자 아이콘(B·I·U·fx 등) -->
+  <Color x:Key="ShColorIconInk">#FF2D3540</Color>
+  <SolidColorBrush x:Key="ShColorIconInkBrush" Color="{StaticResource ShColorIconInk}"/>
+  <!-- 종이 면 -->
+  <Color x:Key="ShColorIconPaper">#FFFFFFFF</Color>
+  <SolidColorBrush x:Key="ShColorIconPaperBrush" Color="{StaticResource ShColorIconPaper}"/>
+  <!-- 종이 접힌 귀·그늘 -->
+  <Color x:Key="ShColorIconPaperShade">#FFE2E7EE</Color>
+  <SolidColorBrush x:Key="ShColorIconPaperShadeBrush" Color="{StaticResource ShColorIconPaperShade}"/>
   <!-- ShShadowRaised: shadow - XAML 대응 없음, DESIGN.md 계약 참고 -->
   <!-- ShShadowDialog: shadow - XAML 대응 없음, DESIGN.md 계약 참고 -->
   <!-- ShShadowPage: shadow - XAML 대응 없음, DESIGN.md 계약 참고 -->
@@ -200,6 +278,8 @@
   <x:Double x:Key="ShSizeControlLg">52</x:Double>
   <x:Double x:Key="ShSizeToolButton">48</x:Double>
   <x:Double x:Key="ShSizeIcon">24</x:Double>
+  <!-- 리본 큰 버튼 아이콘(16px 아이콘의 32 격자 그림, 2배 정수 배율) -->
+  <x:Double x:Key="ShSizeIconLarge">32</x:Double>
   <!-- 프레임리스 앱 타이틀바 -->
   <x:Double x:Key="ShSizeTitlebar">28</x:Double>
   <x:Double x:Key="ShSizeMenubar">22</x:Double>

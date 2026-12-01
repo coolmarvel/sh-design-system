@@ -1,7 +1,7 @@
 ---
 title: 세션 로그
 created: 2026-10-13
-updated: 2026-10-16
+updated: 2026-12-01
 domain: development
 ---
 
@@ -10,6 +10,19 @@ domain: development
 이 파일이 **"언제 무슨 일이 있었나"의 SSOT**다. 세션마다 최상단에 블록 추가.
 
 블록 형식: `## YYYY-MM-DD - 제목` 아래에 **요청/피드백, 수정, 검증, 다음** 순서로 간결하게.
+
+## 2026-12-01 - 두 색 아이콘 계약·아이콘 팔레트 토큰, 작은 글자 규칙 (v0.1.3)
+
+- **요청/피드백**(sh-econsent 세션): SH Form Designer 화면이 한글 2024 보다 "너무 안 보이고 흐리다". 사용자 결정: 아이콘을 두 색 컬러로 전면 교체(공수 커도),
+  Avalonia 12 로 올림, 글꼴 크기는 같으면 유지.
+- **실측**: 한글 2024 리본 라벨 = 맑은 고딕 12px(body 와 같음), 눈금자 숫자 9~10px. 차이는 디자이너 눈금자의 돋움 8px·가는 단색 아이콘·11.3 의 힌팅.
+- **수정**: `tokens/base/color.json` 에 `color.icon.*`(7색 × base/dark/light + line·line-light·ink·paper·paper-shade — 실적용 값),
+  `tokens/base/size.json` 에 `icon-large` 32px. `references/sh-classic/DESIGN.md` §7 을 두 색 평면 아이콘 기본으로(격자·픽셀 맞춤·색 의미·상태·clean-room),
+  §3 에 작은 표시 글자 10px 미만·돋움 금지, 한글 2024 실측, Avalonia 12(힌팅 Full). 0.1.2 → 0.1.3.
+- **검증**: `npm run build && npm run verify` 통과(dist 17 테마 × 13 형식 재생성 — Avalonia ShTokens 에 `ShColorIcon*` 52개). 쇼케이스(도커 8083)를
+  Playwright 로 1440·390 확인 — 토큰 146개, 아이콘 색 견본 표시, 페이지 가로 넘침 없음, 콘솔 오류 0.
+- **다음**: 아이콘 세트 자체를 이 저장소 공용 자산으로(todo P2). sh-econsent 의 `design-tokens/` 는 `sh-ds init` 으로 다시 받아야 `ShColorIcon*` 가 생긴다
+  (지금 두 앱은 아이콘 파일 안에 같은 값의 `Icon*` 브러시를 둔다).
 
 ## 2026-10-29 - 하네스 훅 입력 결함 수정 (코드·버전 변경 없음)
 

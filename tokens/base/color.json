@@ -201,6 +201,113 @@
         "$value": "#7b8490",
         "$description": "[+]/[-] 상자 테두리"
       }
+    },
+    "icon": {
+      "$description": "두 색 평면 아이콘 팔레트(2026-12-01) — 색 면 + 같은 색 진한 윤곽, 종이는 흰 면 + 회색 윤곽. DESIGN.md §7",
+      "blue": {
+        "$value": "#2F7ED8",
+        "$description": "입력 컨트롤·문서 동작"
+      },
+      "blue-dark": {
+        "$value": "#1A5499",
+        "$description": "blue 윤곽"
+      },
+      "blue-light": {
+        "$value": "#CFE3F9",
+        "$description": "blue 면"
+      },
+      "green": {
+        "$value": "#3AA14B",
+        "$description": "추가·확인"
+      },
+      "green-dark": {
+        "$value": "#237A33",
+        "$description": "green 윤곽"
+      },
+      "green-light": {
+        "$value": "#D3EECF",
+        "$description": "green 면"
+      },
+      "orange": {
+        "$value": "#F28C1E",
+        "$description": "계산·나누기"
+      },
+      "orange-dark": {
+        "$value": "#B0600D",
+        "$description": "orange 윤곽"
+      },
+      "orange-light": {
+        "$value": "#FDE3C3",
+        "$description": "orange 면"
+      },
+      "red": {
+        "$value": "#E0413A",
+        "$description": "삭제·경고"
+      },
+      "red-dark": {
+        "$value": "#A8261F",
+        "$description": "red 윤곽"
+      },
+      "red-light": {
+        "$value": "#FAD5D2",
+        "$description": "red 면"
+      },
+      "purple": {
+        "$value": "#8C58C7",
+        "$description": "섹션·구조"
+      },
+      "purple-dark": {
+        "$value": "#62389C",
+        "$description": "purple 윤곽"
+      },
+      "purple-light": {
+        "$value": "#E8DCF7",
+        "$description": "purple 면"
+      },
+      "teal": {
+        "$value": "#16A2A0",
+        "$description": "데이터"
+      },
+      "teal-dark": {
+        "$value": "#0D7473",
+        "$description": "teal 윤곽"
+      },
+      "teal-light": {
+        "$value": "#CAEDEC",
+        "$description": "teal 면"
+      },
+      "yellow": {
+        "$value": "#F7C531",
+        "$description": "강조·폴더"
+      },
+      "yellow-dark": {
+        "$value": "#A27904",
+        "$description": "yellow 윤곽"
+      },
+      "yellow-light": {
+        "$value": "#FFF1C2",
+        "$description": "yellow 면"
+      },
+      "line": {
+        "$value": "#56616F",
+        "$description": "종이·중립 윤곽"
+      },
+      "line-light": {
+        "$value": "#A7B0BC",
+        "$description": "종이 안 글줄·보조선"
+      },
+      "ink": {
+        "$value": "#2D3540",
+        "$description": "글자 아이콘(B·I·U·fx 등)"
+      },
+      "paper": {
+        "$value": "#FFFFFF",
+        "$description": "종이 면"
+      },
+      "paper-shade": {
+        "$value": "#E2E7EE",
+        "$description": "종이 접힌 귀·그늘"
+      }
     }
   }
 }

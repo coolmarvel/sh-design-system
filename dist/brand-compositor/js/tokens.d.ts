@@ -88,6 +88,58 @@ export const colorStageCheckerB: string;
 export const colorTreeLine: string;
 /** [+]/[-] 상자 테두리 */
 export const colorTreeBox: string;
+/** 입력 컨트롤·문서 동작 */
+export const colorIconBlue: string;
+/** blue 윤곽 */
+export const colorIconBlueDark: string;
+/** blue 면 */
+export const colorIconBlueLight: string;
+/** 추가·확인 */
+export const colorIconGreen: string;
+/** green 윤곽 */
+export const colorIconGreenDark: string;
+/** green 면 */
+export const colorIconGreenLight: string;
+/** 계산·나누기 */
+export const colorIconOrange: string;
+/** orange 윤곽 */
+export const colorIconOrangeDark: string;
+/** orange 면 */
+export const colorIconOrangeLight: string;
+/** 삭제·경고 */
+export const colorIconRed: string;
+/** red 윤곽 */
+export const colorIconRedDark: string;
+/** red 면 */
+export const colorIconRedLight: string;
+/** 섹션·구조 */
+export const colorIconPurple: string;
+/** purple 윤곽 */
+export const colorIconPurpleDark: string;
+/** purple 면 */
+export const colorIconPurpleLight: string;
+/** 데이터 */
+export const colorIconTeal: string;
+/** teal 윤곽 */
+export const colorIconTealDark: string;
+/** teal 면 */
+export const colorIconTealLight: string;
+/** 강조·폴더 */
+export const colorIconYellow: string;
+/** yellow 윤곽 */
+export const colorIconYellowDark: string;
+/** yellow 면 */
+export const colorIconYellowLight: string;
+/** 종이·중립 윤곽 */
+export const colorIconLine: string;
+/** 종이 안 글줄·보조선 */
+export const colorIconLineLight: string;
+/** 글자 아이콘(B·I·U·fx 등) */
+export const colorIconInk: string;
+/** 종이 면 */
+export const colorIconPaper: string;
+/** 종이 접힌 귀·그늘 */
+export const colorIconPaperShade: string;
 /** 메뉴·팝오버·툴팁 */
 export const shadowRaised: string;
 /** 대화상자 */
@@ -118,6 +170,8 @@ export const sizeControlMd: string;
 export const sizeControlLg: string;
 export const sizeToolButton: string;
 export const sizeIcon: string;
+/** 리본 큰 버튼 아이콘(16px 아이콘의 32 격자 그림, 2배 정수 배율) */
+export const sizeIconLarge: string;
 /** 프레임리스 앱 타이틀바 */
 export const sizeTitlebar: string;
 export const sizeMenubar: string;

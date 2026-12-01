@@ -1,7 +1,7 @@
 ---
 title: TODO
 created: 2026-10-13
-updated: 2026-10-15
+updated: 2026-12-01
 domain: development
 ---
 
@@ -16,6 +16,8 @@ domain: development
 ## P2 - 가까운 로드맵
 
 - [ ] WPF·Avalonia 부품 스타일 레퍼런스(`components/wpf`, `components/avalonia`) - 지금은 토큰만
+- [ ] 두 색 아이콘 세트(16/32 격자 XAML DrawingImage, 지금 SH Form Designer `Styles/Icons.axaml`·`ViewerIcons.axaml` 와 SH e-Consent 에 복사본)를
+      이 저장소의 공용 자산으로 옮기기 — `components/avalonia/icons` + 쇼케이스 아이콘 견본(SVG 변환). 지금 팔레트만 토큰
 - [ ] project-seed 위저드 디자인 단계에 sh-classic 선택지 추가 (발사대 유지보수 모드에서 사용자 요청 시)
 - [ ] ADR-0003 판정 중 사용자 확인이 필요한 항목 재확인: 대화상자 제목 13px, 스크롤바 12px
 
