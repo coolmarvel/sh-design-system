@@ -11,6 +11,19 @@ domain: development
 
 블록 형식: `## YYYY-MM-DD - 제목` 아래에 **요청/피드백, 수정, 검증, 다음** 순서로 간결하게.
 
+## 2026-12-01 (2) - v0.1.3 소비 프로젝트 일괄 적용 (코드·버전 변경 없음)
+
+- **요청**: sh-classic 계열 소비 프로젝트 전체(sh-it-toolkit 제외)에 v0.1.3 적용 - 토큰, 회색 기본 크롬, 맑은 고딕(10px 이상·정수 px),
+  데스크톱 두 색 평면 아이콘. 메신저도 Pretendard 대신 맑은 고딕. 검증 뒤 커밋·푸시·배포·인스톨러 전달까지.
+- **결과**(각 저장소 session-log 에 상세):
+  - sh-form-designer 0.2.9 · sh-econsent 0.2.25 (classic/avalonia): 아이콘 26색을 `ShColorIcon*` 토큰에 연결, sh-updater 게시
+  - sh-web-editor 1.0.10 (classic/css): 기본 스킨 회색, 파랑은 `.shwe-skin-blue`, Vercel 운영 배포
+  - sh-messenger 0.4.4 (classic+dark/css): Pretendard 제거, 아이콘 49종 재작도, PWA·sh-updater 첫 게시·옛 서버 브리지(HARD), DESIGN.md 재채택
+  - sh-video-editor 0.1.12 (dark/css) · sh-compositor 1.2.3 · file-converter 1.5.4 · pdf-editor-live 2.0.3 · pdf-editor 1.8.2 (brand-compositor/css,js)
+  - remote-assist 0.1.18 (pacsplus/wpf,avalonia): 굴림 유지(pacsplus 예외), 맥 dmg 는 맥에서
+- **계약과 어긋난 점(이 저장소로 되돌릴 것)**: todo 에 옮김 - 다크 바탕의 아이콘 윤곽 대비, CLI 다중 테마, init 이 만드는 DESIGN.md.
+- **다음**: todo P1·P2.
+
 ## 2026-12-01 - 두 색 아이콘 계약·아이콘 팔레트 토큰, 작은 글자 규칙 (v0.1.3)
 
 - **요청/피드백**(sh-econsent 세션): SH Form Designer 화면이 한글 2024 보다 "너무 안 보이고 흐리다". 사용자 결정: 아이콘을 두 색 컬러로 전면 교체(공수 커도),
