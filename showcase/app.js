@@ -143,7 +143,9 @@ function renderTypography() {
   box.append(h3('굵기'));
   for (const w of leaves(f.weight))
     box.append(
-      typeRow(`${w.path[0]} ${w.$value}`, `버튼 라벨 Button  ${w.$description ?? ''}`, { fontWeight: w.$value }),
+      typeRow(`${w.path[0]} ${w.$value}`, `가나다라 제목 강조 Sample  ${w.$description ?? ''}`, {
+        fontWeight: w.$value,
+      }),
     );
   box.append(h3('글꼴'));
   for (const fam of leaves(f.family)) {

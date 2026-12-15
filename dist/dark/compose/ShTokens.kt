@@ -91,7 +91,7 @@ object ShTokens {
   val colorTreeLine = Color(0xff5e636d)
   val colorWarning = Color(0xffe3b341)
   val colorWarningSubtle = Color(0xff3a3120)
-  val fontFamilyContent = "굴림"
+  val fontFamilyContent = "Malgun Gothic"
   val fontFamilyMono = "Cascadia Mono"
   val fontFamilyUi = "Malgun Gothic"
   val fontFamilyUiSkia = "Malgun Gothic"

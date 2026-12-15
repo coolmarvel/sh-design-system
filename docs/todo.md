@@ -1,7 +1,7 @@
 ---
 title: TODO
 created: 2026-10-13
-updated: 2026-12-01
+updated: 2026-12-15
 domain: development
 ---
 
@@ -24,7 +24,6 @@ domain: development
       이 저장소의 공용 자산으로 옮기기 — `components/avalonia/icons` + 쇼케이스 아이콘 견본(SVG 변환). 지금 팔레트만 토큰
       웹 쪽도 각자 그렸다(2026-12-01): sh-web-editor `src/ui/icons.ts`, sh-messenger `components/Icon.tsx`,
       sh-compositor·file-converter `components/icons.tsx`(같은 파일), pdf-editor-live 툴바, sh-video-editor `shell/icon-palette.ts` - 공용 SVG 세트 후보
-- [ ] pacsplus 테마의 굴림 예외: remote-assist 0.1.18 은 굴림 유지(ADR-0007). 사용자가 화면을 보고 맑은 고딕으로 바꿀지 결정
 - [ ] project-seed 위저드 디자인 단계에 sh-classic 선택지 추가 (발사대 유지보수 모드에서 사용자 요청 시)
 - [ ] ADR-0003 판정 중 사용자 확인이 필요한 항목 재확인: 대화상자 제목 13px, 스크롤바 12px
 

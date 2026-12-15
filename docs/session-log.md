@@ -1,7 +1,7 @@
 ---
 title: 세션 로그
 created: 2026-10-13
-updated: 2026-12-01
+updated: 2026-12-15
 domain: development
 ---
 
@@ -10,6 +10,26 @@ domain: development
 이 파일이 **"언제 무슨 일이 있었나"의 SSOT**다. 세션마다 최상단에 블록 추가.
 
 블록 형식: `## YYYY-MM-DD - 제목` 아래에 **요청/피드백, 수정, 검증, 다음** 순서로 간결하게.
+
+## 2026-12-15 - 맑은 고딕 기준 통일(content·pacsplus)·버튼 굵기 400 정리 (v0.1.4)
+
+- **요청/피드백**: 배포된 쇼케이스(`https://sh-design-system.vercel.app`)의 기본 폰트와 굵기 현황을 파악한 뒤,
+  굴림이 깨져 보이므로 벤치마킹 대상인 `pacsplus` 를 포함해 전체 기준을 맑은 고딕 우선으로 통일하고,
+  굵게(Bold)는 제목과 강조에만 쓰며 버튼도 통일감을 위해 400(regular)으로 낮춰 재배포.
+- **수정**:
+  - `tokens/base/typography.json`: `font.family.content` 를 맑은 고딕 우선으로 변경(굴림 제거), `font.weight.*` 설명 갱신(`semibold` 600 은 소비 프로젝트 호환용 유지).
+  - `tokens/themes/pacsplus.json`: `font.family.ui` 굴림 덮어쓰기 제거(베이스 맑은 고딕 상속).
+  - `components/css/sh-classic.css`: `.sh-btn` 을 `var(--sh-font-weight-regular)` (400)로, 활성 세그먼트(`.sh-segment button[aria-checked='true']`)를 `var(--sh-font-weight-bold)` (700)로 변경.
+    검증 중 발견한 선택자 우선순위 버그(`.sh-root button` 이 `.sh-btn`·`.sh-btn--primary`·`.sh-btn--danger`·`.sh-tab` 을 덮어쓰던 문제)를 `:where(...)` 로 수정.
+  - `showcase/`: `showcase.css` `.swatch__name` 을 `bold` 로, `index.html` 타이포그래피 안내 문구·데모 툴바 글꼴 옵션(`맑은 고딕`/`바탕`) 갱신, `app.js` 굵기 견본 문구 정리.
+  - 계약·문서: `references/sh-classic/DESIGN.md` (§3·§4.1·§4.6·머리말), `docs/adr/0005-malgun-unification-and-regular-buttons.md` 신규,
+    ADR-0003·0004 대체 표시, `docs/todo.md` (`pacsplus` 굴림 예외 해소 제거), `docs/changelog.md`. `package.json` 0.1.3 -> 0.1.4.
+- **검증**: `npm run format && npm run build && npm run verify` 통과(17개 테마 × 13개 플랫폼 `dist/` 재생성, `dist/` 내 Gulim 값 0건).
+  Playwright 1440·390 두 크기에서 `classic`·`pacsplus` 테마 확인 - 가로 넘침 0, 콘솔/네트워크 오류 0, 모든 버튼(패널 제목 안 포함) `fontWeight: 400`,
+  주 버튼 글자 `#ffffff`·위험 버튼 `#d42f37` 정상, 제목·활성 세그먼트 `700`. (WSL 에 도커 미설치로 로컬 정적 서버로 확인.)
+- **배포**: `npm run deploy:site` 로 Vercel 프로덕션 배포 완료(`https://sh-design-system.vercel.app`, HTTP 200,
+  `dist/classic/css/tokens.css`·`dist/pacsplus/css/tokens.css`·`components/css/sh-classic.css` 반영 확인).
+- **다음**: 소비 프로젝트(sh-web-editor 등)에 필요 시 `sh-ds update` 로 v0.1.4 반영, todo P1·P2.
 
 ## 2026-12-01 (2) - v0.1.3 소비 프로젝트 일괄 적용 (코드·버전 변경 없음)
 

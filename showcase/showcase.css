@@ -84,7 +84,7 @@ body {
   border: var(--sh-border-width) solid var(--sh-color-border-strong);
 }
 .swatch__name {
-  font-weight: var(--sh-font-weight-semibold);
+  font-weight: var(--sh-font-weight-bold);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;

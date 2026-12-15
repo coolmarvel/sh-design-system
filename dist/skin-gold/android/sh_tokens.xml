@@ -128,7 +128,7 @@
   <dimen name="border_focus_offset">-3dp</dimen>
   <string name="font_family_ui">Malgun Gothic</string>
   <string name="font_family_ui_skia">Malgun Gothic</string>
-  <string name="font_family_content">굴림</string>
+  <string name="font_family_content">Malgun Gothic</string>
   <string name="font_family_mono">Cascadia Mono</string>
   <dimen name="font_size_caption">11sp</dimen>
   <dimen name="font_size_body">12sp</dimen>

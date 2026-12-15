@@ -25,8 +25,15 @@
         "$description": "Avalonia/Skia 렌더러용 이름. 0.1.2 부터 ui 와 같은 값 (호환 유지, 2026-10-15)"
       },
       "content": {
-        "$value": ["굴림", "Gulim", "Malgun Gothic", "맑은 고딕", "Apple SD Gothic Neo", "Noto Sans KR", "sans-serif"],
-        "$description": "편집기 본문 콘텐츠 (sh-web-editor)"
+        "$value": [
+          "Malgun Gothic",
+          "맑은 고딕",
+          "Apple SD Gothic Neo",
+          "Noto Sans CJK KR",
+          "Noto Sans KR",
+          "sans-serif"
+        ],
+        "$description": "편집기 본문 콘텐츠 - 맑은 고딕 우선 (굴림 깨짐 해소, 2026-12-15)"
       },
       "mono": {
         "$value": ["Cascadia Mono", "Consolas", "D2Coding", "ui-monospace", "monospace"]
@@ -58,15 +65,16 @@
     "weight": {
       "$type": "fontWeight",
       "regular": {
-        "$value": 400
+        "$value": 400,
+        "$description": "본문·라벨·버튼 - 기본"
       },
       "semibold": {
         "$value": 600,
-        "$description": "버튼 라벨"
+        "$description": "강조 보조 - 호환 유지 (맑은 고딕에는 600 이 없어 700 으로 그려진다)"
       },
       "bold": {
         "$value": 700,
-        "$description": "제목·legend - 상한"
+        "$description": "제목·강조·legend - 상한"
       }
     },
     "line-height": {

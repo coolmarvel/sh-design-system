@@ -216,11 +216,11 @@ export const radiusRound: string;
 export const borderWidth: string;
 /** 포커스 점선을 안쪽 3px 에 */
 export const borderFocusOffset: string;
-/** PACSPLUS 뷰어 실측 글꼴 굴림 (ADR-0004 의 예외: 원본 모양이 테마의 정체성) */
+/** UI 기본 - 맑은 고딕 12px. 돋움은 굵은 글꼴이 없어 Windows 가 굵게를 흉내 내며 12px 제목이 번진다 (2026-10-15) */
 export const fontFamilyUi: string;
 /** Avalonia/Skia 렌더러용 이름. 0.1.2 부터 ui 와 같은 값 (호환 유지, 2026-10-15) */
 export const fontFamilyUiSkia: string;
-/** 편집기 본문 콘텐츠 (sh-web-editor) */
+/** 편집기 본문 콘텐츠 - 맑은 고딕 우선 (굴림 깨짐 해소, 2026-12-15) */
 export const fontFamilyContent: string;
 export const fontFamilyMono: string;
 /** 상태 칸·단축키·툴팁·배지 */
@@ -233,10 +233,11 @@ export const fontSizeEmphasis: string;
 export const fontSizeTitle: string;
 /** 문서·랜딩 제목 - 크롬에는 쓰지 않는다 */
 export const fontSizeHeading: string;
+/** 본문·라벨·버튼 - 기본 */
 export const fontWeightRegular: number;
-/** 버튼 라벨 */
+/** 강조 보조 - 호환 유지 (맑은 고딕에는 600 이 없어 700 으로 그려진다) */
 export const fontWeightSemibold: number;
-/** 제목·legend - 상한 */
+/** 제목·강조·legend - 상한 */
 export const fontWeightBold: number;
 export const fontLineHeightTight: number;
 export const fontLineHeightDense: number;

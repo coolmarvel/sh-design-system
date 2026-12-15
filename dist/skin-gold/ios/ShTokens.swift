@@ -90,7 +90,7 @@ public enum ShTokens {
     public static let colorTreeLine = UIColor(red: 0.604, green: 0.627, blue: 0.659, alpha: 1) /** 연결선 점선 */
     public static let colorWarning = UIColor(red: 0.541, green: 0.353, blue: 0.000, alpha: 1)
     public static let colorWarningSubtle = UIColor(red: 1.000, green: 0.957, blue: 0.839, alpha: 1) /** 툴팁 면·경고 띠 */
-    public static let fontFamilyContent = "굴림" /** 편집기 본문 콘텐츠 (sh-web-editor) */
+    public static let fontFamilyContent = "Malgun Gothic" /** 편집기 본문 콘텐츠 - 맑은 고딕 우선 (굴림 깨짐 해소, 2026-12-15) */
     public static let fontFamilyMono = "Cascadia Mono"
     public static let fontFamilyUi = "Malgun Gothic" /** UI 기본 - 맑은 고딕 12px. 돋움은 굵은 글꼴이 없어 Windows 가 굵게를 흉내 내며 12px 제목이 번진다 (2026-10-15) */
     public static let fontFamilyUiSkia = "Malgun Gothic" /** Avalonia/Skia 렌더러용 이름. 0.1.2 부터 ui 와 같은 값 (호환 유지, 2026-10-15) */
@@ -102,9 +102,9 @@ public enum ShTokens {
     public static let fontSizeEmphasis = CGFloat(13) /** 대화상자 제목·섹션 강조 */
     public static let fontSizeHeading = CGFloat(16) /** 문서·랜딩 제목 - 크롬에는 쓰지 않는다 */
     public static let fontSizeTitle = CGFloat(14) /** 화면 제목 (크롬 글자 상한) */
-    public static let fontWeightBold = CGFloat(700) /** 제목·legend - 상한 */
-    public static let fontWeightRegular = CGFloat(400)
-    public static let fontWeightSemibold = CGFloat(600) /** 버튼 라벨 */
+    public static let fontWeightBold = CGFloat(700) /** 제목·강조·legend - 상한 */
+    public static let fontWeightRegular = CGFloat(400) /** 본문·라벨·버튼 - 기본 */
+    public static let fontWeightSemibold = CGFloat(600) /** 강조 보조 - 호환 유지 (맑은 고딕에는 600 이 없어 700 으로 그려진다) */
     public static let motionDurationFast = CGFloat(100) /** hover 색 전환에만 */
     public static let motionDurationNone = CGFloat(0) /** 이동·크기 애니메이션 없음 - 기본 */
     public static let radiusNone = CGFloat(0) /** 모든 컨트롤·패널·대화상자·메뉴 */

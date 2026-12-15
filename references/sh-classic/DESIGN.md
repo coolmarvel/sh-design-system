@@ -8,7 +8,7 @@ primary_color: "#2f6fed"
 omd: "0.1"
 mode: owned # 남의 브랜드를 관찰한 것이 아니라 이성현이 소유한 디자인 시스템
 created: "2026-10-13"
-updated: "2026-10-13"
+updated: "2026-12-15"
 author: 이성현 (SeongHyun Lee)
 lineage:
   base: [ sh-web-editor, sh-messenger ] # 2026-10-13 사용자 지정 - 두 프로젝트가 기준, 나머지는 이 둘을 차용
@@ -17,7 +17,7 @@ lineage:
   refined_by: [ sh-compositor, sh-econsent, sh-form-designer, remote-assist, pdf-editor-live ]
 platforms: [ css, scss, less, js, tailwind3, tailwind4, dtcg, wpf, avalonia, ios, android, compose, flutter ]
 components:
-  button: { bg: gradient.bevel, border: "1px color.control.border", radius: radius.none, height: size.control.md, padding: "0 space.12", font: "font.size.body / font.weight.semibold", hover: "bg color.canvas + border color.hover-edge", pressed: "bg color.control.pressed", focus: "1px dotted color.text, inset 3px" }
+  button: { bg: gradient.bevel, border: "1px color.control.border", radius: radius.none, height: size.control.md, padding: "0 space.12", font: "font.size.body / font.weight.regular", hover: "bg color.canvas + border color.hover-edge", pressed: "bg color.control.pressed", focus: "1px dotted color.text, inset 3px" }
   button-primary: { bg: color.accent, border: "1px color.accent-pressed", fg: color.on-accent, hover: color.accent-hover, pressed: color.accent-pressed, rule: "화면·대화상자마다 하나" }
   tool-button: { bg: transparent, border: "1px transparent", size: size.tool-button, icon: size.icon, hover: "bg color.canvas + border color.hover-edge", on: "bg gradient.pressed + border color.chrome.toolbar-edge" }
   input: { bg: color.canvas, border: "1px color.border-strong", height: size.control.md, padding: "0 space.4", hover: "border color.hover-edge", focus: "border color.accent (링 없음)" }
@@ -123,7 +123,7 @@ tokens:
   typography:
     family-ui: "'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Noto Sans KR', sans-serif"
     family-ui-skia: "'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Noto Sans KR', sans-serif"
-    family-content: 굴림, Gulim, 'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif
+    family-content: "'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Noto Sans KR', sans-serif"
     family-mono: "'Cascadia Mono', Consolas, D2Coding, ui-monospace, monospace"
     size-caption: 11px
     size-body: 12px
@@ -288,7 +288,6 @@ themes:
       gradient-status: "linear-gradient(to bottom, #bee1ff 0%, #bee1ff 100%)"
       gradient-pressed: "linear-gradient(to bottom, #f0f0f0 0%, #dddddd 100%)"
       gradient-bevel: "linear-gradient(to bottom, #ffffff 0%, #dddddd 100%)"
-      font-family-ui: 굴림, Gulim, 'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', sans-serif
   skin-blue:
     description: DEXT5 파랑 스킨 - sh-web-editor·sh-compositor 기본이던 크롬 색 (DEXT5 3.5 blue 실측)
     tokens:
@@ -636,20 +635,22 @@ PACS 뷰어, 메신저 PC 판)의 문법을 지금 기술로 다시 만든다.
 |---|---|---|
 | UI 글꼴 | `--sh-font-family-ui` | 맑은 고딕, Apple SD Gothic Neo, Noto Sans CJK KR, Noto Sans KR 순 (0.1.2 부터, ADR-0004) |
 | Avalonia/Skia | `--sh-font-family-ui-skia` | UI 글꼴과 같은 값. 0.1.1 까지 쓰던 이름을 호환용으로 남긴다 |
-| 편집 콘텐츠 | `--sh-font-family-content` | 굴림 (문서·에디터 본문) |
+| 편집 콘텐츠 | `--sh-font-family-content` | 맑은 고딕 우선 (문서·에디터 본문. 굴림 깨짐 해소, 0.1.4, ADR-0005) |
 | 고정폭 | `--sh-font-family-mono` | Cascadia Mono, Consolas, D2Coding 순 |
 
 크기는 다섯 단계만 쓴다: caption 11 · **body 12 (기본)** · emphasis 13 · title 14 · heading 16.
-굵기는 400 · 600(버튼) · 700(제목·legend, 상한). 줄 높이는 1.2 / 1.3 / 1.45.
+굵기는 **400 (본문·라벨·버튼 기본)** · 700 (제목·강조·legend, 상한). 줄 높이는 1.2 / 1.3 / 1.45.
+(`--sh-font-weight-semibold` 600 토큰은 호환용으로 남기며, 맑은 고딕에서는 700 과 같이 그려진다.)
 
 - 크롬 글자는 14px 를 넘지 않는다. 16px 는 문서·안내 페이지 제목에만.
 - 글자 크기는 정수 px 만. 11.5px 같은 값은 힌팅이 흐트러져 글자가 흐려진다.
-- 눈금자 숫자·배지 같은 작은 표시 글자도 **10px 미만으로 쓰지 않고**, 돋움으로 그리지 않는다(작은 크기에서 비트맵 글리프라 깨진다 —
+- 눈금자 숫자·배지 같은 작은 표시 글자도 **10px 미만으로 쓰지 않고**, 돋움으로 그리지 않는다(작은 크기에서 비트맵 글리프라 깨진다 -
   SH Form Designer 눈금자 8px 돋움, 2026-12-01). 실측: 한글 2024 리본 라벨은 맑은 고딕 12px(body 와 같음), 눈금자 숫자 9~10px.
-- Avalonia 앱은 12 이상을 쓴다 — 글자 힌팅 기본값이 Full(작은 글자를 픽셀 격자에 맞춤). 11.3 은 힌팅을 조절할 수 없다.
-- 크롬 글자의 굵게는 실제 굵은 글꼴(맑은 고딕 Bold)로만 그린다. 굵은 글꼴이 없는 돋움·굴림을 UI 글꼴로 쓰지 않는다.
-  흉내 낸 굵게는 12px 에서 획이 번진다. 다만 `font-synthesis` 를 전역으로 끄지 않는다: 굴림 본문(`--sh-font-family-content`)의
-  사용자 굵게가 사라진다.
+- Avalonia 앱은 12 이상을 쓴다 - 글자 힌팅 기본값이 Full(작은 글자를 픽셀 격자에 맞춤). 11.3 은 힌팅을 조절할 수 없다.
+- 글자의 굵게(700)는 제목(타이틀바·패널·대화상자·그룹 박스 legend)과 명시적 강조에만 쓰며, 실제 굵은 글꼴(맑은 고딕 Bold)로만 그린다.
+  버튼 라벨을 포함한 일반 컨트롤은 모두 보통 굵기(400)로 통일한다(ADR-0005).
+- 굵은 글꼴이 없고 12px 에서 깨져 보이는 돋움·굴림은 UI 와 기본 본문 글꼴로 쓰지 않는다(pacsplus 테마 포함).
+  다만 `font-synthesis` 를 전역으로 끄지 않는다: 사용자가 문서에서 직접 굴림·돋움을 골랐을 때 굵게 서식이 사라지지 않게 한다.
 - `letter-spacing`·대문자 변환을 쓰지 않는다. 글꼴 스무딩(`-webkit-font-smoothing`)을 건드리지 않는다.
 - 숫자 열(크기·시간·좌표)은 `font-variant-numeric: tabular-nums`.
 - 한국어 본문은 `word-break: keep-all`. 크롬 라벨은 줄바꿈하지 않는다(`nowrap` + 말줄임).
@@ -663,12 +664,13 @@ PACS 뷰어, 메신저 PC 판)의 문법을 지금 기술로 다시 만든다.
 
 | 종류 | 기본 | hover | 눌림 | 비활성 |
 |---|---|---|---|---|
-| 기본(베벨) | `--sh-gradient-bevel` 면, 1px `--sh-color-control-border`, 글자 600 | 흰 면 + 1px `--sh-color-hover-edge` | `--sh-color-control-pressed` 단색(오목) | 면 `--sh-color-sunken`, 테두리 `--sh-color-border`, 글자 `--sh-color-text-disabled` |
+| 기본(베벨) | `--sh-gradient-bevel` 면, 1px `--sh-color-control-border`, 글자 400 | 흰 면 + 1px `--sh-color-hover-edge` | `--sh-color-control-pressed` 단색(오목) | 면 `--sh-color-sunken`, 테두리 `--sh-color-border`, 글자 `--sh-color-text-disabled` |
 | 주(primary) | `--sh-color-accent` 채움, 1px `--sh-color-accent-pressed`, 흰 글자 | `--sh-color-accent-hover` | `--sh-color-accent-pressed` | 면 `--sh-color-control-bottom`, 글자 비활성 |
 | 위험(외곽선) | 베벨 면 + 글자 `--sh-color-danger` + 테두리 `--sh-color-danger-border` | 면 `--sh-color-danger-subtle`, 테두리 `--sh-color-danger` | 눌림 면 | 기본과 같음 |
 | 위험(채움) | `--sh-color-danger` 채움 + 흰 글자 | 조금 어둡게 | - | - |
 
 - 높이 24 (`--sh-size-control-md`), 좌우 패딩 12, 작은 버튼 22. 대화상자 버튼 최소 폭 72.
+- **모든 버튼(기본·주·위험·작은 버튼)의 글자 굵기는 400(regular)으로 통일한다** (ADR-0005).
 - **주 버튼은 한 화면·한 대화상자에 하나.** 버튼 순서는 보조 다음에 주. 위험 동작이 주이면 맨 오른쪽.
 - 삭제류 버튼은 빨강 외곽선. 되돌릴 수 없는 확인 대화상자의 주 버튼만 빨강 채움.
 - 로딩 중에는 폭을 유지하고 라벨 자리에 12px 스피너.
@@ -715,7 +717,7 @@ PACS 뷰어, 메신저 PC 판)의 문법을 지금 기술로 다시 만든다.
 
 - 체크박스 13×13, 흰 면, 1px border-strong, **체크 = 진한 글자색 ✓** (accent 채움 아님). 중간 상태 = 7×7 사각. hover 테두리 hover-edge.
 - 라디오 13×13 원 - 반경 예외. 선택 점은 글자색.
-- 세그먼트: 1px border-strong 묶음, 항목 22, 베벨 면, 항목 사이 1px. 선택 = `--sh-color-accent-subtle` 면 + 진한 글자 + 600.
+- 세그먼트: 1px border-strong 묶음, 항목 22, 베벨 면, 항목 사이 1px. 선택 = `--sh-color-accent-subtle` 면 + 진한 글자 + 700(bold).
 
 ### 4.7 표·목록
 

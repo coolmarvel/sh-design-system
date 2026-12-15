@@ -93,7 +93,7 @@ class ShTokens {
     static const colorTreeLine = Color(0xFF5E636D); /** 연결선 점선 */
     static const colorWarning = Color(0xFFE3B341);
     static const colorWarningSubtle = Color(0xFF3A3120); /** 툴팁 면·경고 띠 */
-    static const fontFamilyContent = "굴림"; /** 편집기 본문 콘텐츠 (sh-web-editor) */
+    static const fontFamilyContent = "Malgun Gothic"; /** 편집기 본문 콘텐츠 - 맑은 고딕 우선 (굴림 깨짐 해소, 2026-12-15) */
     static const fontFamilyMono = "Cascadia Mono";
     static const fontFamilyUi = "Malgun Gothic"; /** UI 기본 - 맑은 고딕 12px. 돋움은 굵은 글꼴이 없어 Windows 가 굵게를 흉내 내며 12px 제목이 번진다 (2026-10-15) */
     static const fontFamilyUiSkia = "Malgun Gothic"; /** Avalonia/Skia 렌더러용 이름. 0.1.2 부터 ui 와 같은 값 (호환 유지, 2026-10-15) */
@@ -105,9 +105,9 @@ class ShTokens {
     static const fontSizeEmphasis = 13.0; /** 대화상자 제목·섹션 강조 */
     static const fontSizeHeading = 16.0; /** 문서·랜딩 제목 - 크롬에는 쓰지 않는다 */
     static const fontSizeTitle = 14.0; /** 화면 제목 (크롬 글자 상한) */
-    static const fontWeightBold = 700.0; /** 제목·legend - 상한 */
-    static const fontWeightRegular = 400.0;
-    static const fontWeightSemibold = 600.0; /** 버튼 라벨 */
+    static const fontWeightBold = 700.0; /** 제목·강조·legend - 상한 */
+    static const fontWeightRegular = 400.0; /** 본문·라벨·버튼 - 기본 */
+    static const fontWeightSemibold = 600.0; /** 강조 보조 - 호환 유지 (맑은 고딕에는 600 이 없어 700 으로 그려진다) */
     static const motionDurationFast = 100.0; /** hover 색 전환에만 */
     static const motionDurationNone = 0.0; /** 이동·크기 애니메이션 없음 - 기본 */
     static const radiusNone = 0.0; /** 모든 컨트롤·패널·대화상자·메뉴 */

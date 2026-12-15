@@ -140,11 +140,11 @@ export const radiusRound = "9999px"; // 상태 점·dirty 점에만
 export const borderWidth = "1px"; // 모든 선은 1px
 export const borderFocusOffset = "-3px"; // 포커스 점선을 안쪽 3px 에
 export const fontFamilyUi =
-  "굴림, Gulim, 'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', sans-serif"; // PACSPLUS 뷰어 실측 글꼴 굴림 (ADR-0004 의 예외: 원본 모양이 테마의 정체성)
+  "'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Noto Sans KR', sans-serif"; // UI 기본 - 맑은 고딕 12px. 돋움은 굵은 글꼴이 없어 Windows 가 굵게를 흉내 내며 12px 제목이 번진다 (2026-10-15)
 export const fontFamilyUiSkia =
   "'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Noto Sans KR', sans-serif"; // Avalonia/Skia 렌더러용 이름. 0.1.2 부터 ui 와 같은 값 (호환 유지, 2026-10-15)
 export const fontFamilyContent =
-  "굴림, Gulim, 'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif"; // 편집기 본문 콘텐츠 (sh-web-editor)
+  "'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Noto Sans KR', sans-serif"; // 편집기 본문 콘텐츠 - 맑은 고딕 우선 (굴림 깨짐 해소, 2026-12-15)
 export const fontFamilyMono =
   "'Cascadia Mono', Consolas, D2Coding, ui-monospace, monospace";
 export const fontSizeCaption = "11px"; // 상태 칸·단축키·툴팁·배지
@@ -152,9 +152,9 @@ export const fontSizeBody = "12px"; // 본문·라벨·버튼·메뉴 - 기본
 export const fontSizeEmphasis = "13px"; // 대화상자 제목·섹션 강조
 export const fontSizeTitle = "14px"; // 화면 제목 (크롬 글자 상한)
 export const fontSizeHeading = "16px"; // 문서·랜딩 제목 - 크롬에는 쓰지 않는다
-export const fontWeightRegular = 400;
-export const fontWeightSemibold = 600; // 버튼 라벨
-export const fontWeightBold = 700; // 제목·legend - 상한
+export const fontWeightRegular = 400; // 본문·라벨·버튼 - 기본
+export const fontWeightSemibold = 600; // 강조 보조 - 호환 유지 (맑은 고딕에는 600 이 없어 700 으로 그려진다)
+export const fontWeightBold = 700; // 제목·강조·legend - 상한
 export const fontLineHeightTight = 1.2;
 export const fontLineHeightDense = 1.3;
 export const fontLineHeightNormal = 1.45;
